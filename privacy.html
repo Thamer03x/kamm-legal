@@ -82,7 +82,7 @@
 
   <section id="ar" data-dir="rtl" class="lang-section active">
     <h1 class="doc-title">كَمّ — سياسة الخصوصية</h1>
-    <div class="updated">آخر تحديث: ٨ يوليو ٢٠٢٦</div>
+    <div class="updated">آخر تحديث: ٢٧ ديسمبر ٢٠٢٦</div>
 
     <p>تطبيق "كَمّ" هو تطبيق لتتبع الاشتراكات والفواتير والقروض، طوّره ويديره مطوّر مستقل ("نحن"). توضّح هذه السياسة ما يجمعه التطبيق من بيانات، ولماذا، وكيف يمكنك التحكم بها.</p>
 
@@ -94,12 +94,14 @@
       <li><strong>بيانات الاشتراكات/الفواتير/القروض</strong> (الأسماء، المبالغ، العملات، تواريخ الاستحقاق، إعدادات التذكير): لمشتركي Kamm Pro فقط، لأغراض المزامنة والنسخ الاحتياطي السحابي.</li>
       <li><strong>نسخ احتياطية سحابية</strong>: عند إنشائها من قِبل مشتركي Kamm Pro، بحد أقصى ١٠ نسخ حديثة لكل حساب.</li>
       <li><strong>الملاحظات (Feedback)</strong>: عند إرسالك ملاحظة من داخل التطبيق فقط — نجمع نص رسالتك، ومعلومات تقنية بسيطة (نسخة التطبيق، نوع الجهاز ونظام التشغيل) لمساعدتنا على تشخيص وحل المشكلة. تعمل هذه الميزة للجميع حتى بدون حساب.</li>
+      <li><strong>تقارير الأعطال</strong>: عند حدوث عطل أو خطأ في التطبيق — تفاصيل الخطأ (مكانه في الكود)، نسخة التطبيق، نوع الجهاز ونسخة نظام التشغيل، لمساعدتنا على إصلاحه. لا تتضمن اسمك أو بريدك أو أي من اشتراكاتك أو مبالغك.</li>
+      <li><strong>إحصائيات استخدام مجهولة</strong>: خطوات عامة في التطبيق (مثل إنهاء شاشات البداية، إضافة أول عنصر، ظهور شاشة الشراء أو إتمام الشراء)، مع معرّف مجهول لا يرتبط بهويتك، لنفهم أين نحسّن التطبيق. لا تتضمن اسمك أو بريدك أو أسماء اشتراكاتك أو مبالغها.</li>
     </ul>
     <p>إذا لم تكن مشتركاً في Kamm Pro، تبقى جميع بياناتك المالية على جهازك فقط ولا تُرسل إلى خوادمنا إطلاقاً.</p>
 
     <h2>٢. بيانات لا نجمعها</h2>
     <ul>
-      <li>لا نستخدم أي أدوات إعلانات أو تحليلات، ولا نتتبعك عبر تطبيقات أو مواقع أخرى.</li>
+      <li>لا نستخدم أي أدوات إعلانات، ولا نتتبعك عبر تطبيقات أو مواقع أخرى. إحصائيات الاستخدام المذكورة أعلاه مجهولة ولا ترتبط بهويتك.</li>
       <li>لا نجمع موقعك الجغرافي، جهات اتصالك، صورك، أو سجل تصفحك.</li>
       <li>بصمة الوجه/الإصبع (قفل التطبيق) تُدار بالكامل عبر نظام تشغيل جهازك — نحن لا نرى ولا نخزّن أي بيانات بيومترية.</li>
       <li>لا نرى ولا نخزّن بيانات بطاقتك البنكية أبداً؛ عمليات الشراء تُعالَج عبر Apple أو Google وعبر RevenueCat.</li>
@@ -109,6 +111,8 @@
     <ul>
       <li><strong>Supabase</strong> — يستضيف قاعدة البيانات والمصادقة لحسابات Kamm Pro.</li>
       <li><strong>RevenueCat</strong> — يدير عمليات الشراء داخل التطبيق وحالة اشتراك Kamm Pro.</li>
+      <li><strong>Sentry</strong> — يستقبل تقارير الأعطال والأخطاء لمساعدتنا على إصلاحها.</li>
+      <li><strong>TelemetryDeck</strong> — يستقبل إحصائيات الاستخدام المجهولة الموضّحة أعلاه.</li>
       <li><strong>تسجيل الدخول عبر Google / Apple</strong> — لغرض المصادقة فقط، وباختيارك.</li>
       <li><strong>واجهة أسعار الصرف (Frankfurter / البنك المركزي الأوروبي)</strong> — لتوفير أسعار تحويل العملات؛ لا تُرسل أي بيانات شخصية لهذه الخدمة.</li>
     </ul>
@@ -136,7 +140,7 @@
 
   <section id="en" data-dir="ltr" class="lang-section">
     <h1 class="doc-title">Kamm — Privacy Policy</h1>
-    <div class="updated">Last updated: July 8, 2026</div>
+    <div class="updated">Last updated: December 27, 2026</div>
 
     <p>Kamm ("the App") is a subscription, bill, and loan tracker developed and operated by an independent developer ("we", "us"). This policy explains what information the App collects, why, and how you can control it.</p>
 
@@ -149,12 +153,14 @@
       <tr><td>Subscription / bill / loan entries (names, amounts, currencies, due dates, reminder settings)</td><td>Kamm Pro subscribers only</td><td>Cloud sync and cloud backups</td></tr>
       <tr><td>Backup snapshots (a full copy of the above, on request)</td><td>Kamm Pro subscribers who create a cloud backup</td><td>Letting you restore your data later; capped at your 10 most recent backups</td></tr>
       <tr><td>Feedback (your message, plus basic technical info: app version, device type, OS version)</td><td>Only when you send feedback from inside the app</td><td>Diagnosing and fixing the issues you report. Available to everyone, including without an account</td></tr>
+      <tr><td>Crash reports (error details such as where in the code it happened, app version, device model, OS version)</td><td>When the app crashes or hits an error</td><td>Finding and fixing bugs. They don't include your name, email, or any of your entries or amounts</td></tr>
+      <tr><td>Anonymous usage statistics (general steps such as finishing onboarding, adding a first item, seeing the purchase screen or completing a purchase), with an anonymous identifier not linked to your identity</td><td>While you use the app</td><td>Understanding where to improve the app. They don't include your name, email, or the names or amounts of your entries</td></tr>
     </table>
     <p>If you are not a Kamm Pro subscriber, all of your financial entries stay only on your device (local storage) and are never sent to our servers.</p>
 
     <h2>2. Information we do <em>not</em> collect</h2>
     <ul>
-      <li>We do not use advertising or analytics SDKs, and we do not track you across other apps or websites.</li>
+      <li>We do not use advertising SDKs, and we do not track you across other apps or websites. The usage statistics described above are anonymous and not linked to your identity.</li>
       <li>We do not collect your location, contacts, photos, or browsing history.</li>
       <li>Face ID / Touch ID (App Lock) is handled entirely by your device's operating system — we never see or store any biometric data.</li>
       <li>We never see or store your payment card details. Purchases are processed by Apple or Google and by RevenueCat, our subscription-management provider.</li>
@@ -164,6 +170,8 @@
     <ul>
       <li><strong>Supabase</strong> — hosts the database and authentication for Kamm Pro accounts.</li>
       <li><strong>RevenueCat</strong> — manages and validates in-app purchases and your Kamm Pro entitlement.</li>
+      <li><strong>Sentry</strong> — receives crash and error reports so we can fix them.</li>
+      <li><strong>TelemetryDeck</strong> — receives the anonymous usage statistics described above.</li>
       <li><strong>Google Sign-In / Sign in with Apple</strong> — used only to authenticate you, at your choice.</li>
       <li><strong>Frankfurter / European Central Bank exchange rate API</strong> — provides currency conversion rates; no personal data is sent to this service.</li>
     </ul>
